@@ -1,0 +1,61 @@
+/* === Global === */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: url("2.jpg") no-repeat center center fixed;
+    background-size: cover;   /* Agar gambar memenuhi seluruh layar */
+    color: #161616;
+}
+
+
+
+h1, h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* === Table === */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}   
+
+/* === Link === */
+a {
+    color: blue;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+/* === Form === */
+form {
+    margin-top: 30px;
+    text-align: center;
+}
+input, textarea, button {
+    width: 300px;
+    margin: 10px auto;
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    display: block;
+}
+button {
+    background: #4a90e2;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+button:hover {
+    background: #357ac9;
+}
